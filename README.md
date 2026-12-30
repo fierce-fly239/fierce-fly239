@@ -4,6 +4,8 @@ I'm a Computer Science student at Vedam School of Technology. Before college, I 
 
 **I write these myself:** Python, SQL, HTML, CSS, Java and JavaScript.
 
+**Development Intern at [NXtutors](https://www.nxtutors.com),** back for a second internship since December 2026.
+
 **Intern at [Ambiyaa](https://ambiyaa.com),** working on three online shops: [CalmNCalculated](https://calmncalculated.com), [ThreadsWellThought](https://threadswellthought.com) and [Khurafatee](https://khurafatee.com), all live and taking orders.
 
 **Open source contributions:** [cBioPortal](https://github.com/search?q=author%3Afierce-fly239+org%3AcBioPortal+is%3Apr+is%3Amerged&type=pullrequests), 2 pull requests merged.
